@@ -1,0 +1,16 @@
+{
+  "name": "bing-daily-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "直接对接微软必应每日壁纸接口的 Python / JavaScript 示例与下载工具",
+  "type": "module",
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "start": "node download.mjs",
+    "basic": "node basic.mjs",
+    "test": "node --test bing.test.mjs"
+  },
+  "license": "MIT"
+}

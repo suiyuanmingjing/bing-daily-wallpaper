@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# 下载的壁纸与本地文件
+wallpapers/
+bing_*.jpg
+
+# 环境、编辑器与本地工具数据
+.env
+.idea/
+.vscode/
+.workbuddy/
+.DS_Store
+Thumbs.db
