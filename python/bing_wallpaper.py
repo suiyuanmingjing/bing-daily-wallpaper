@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """必应每日壁纸下载器（Python 版）。
 
 直接对接必应首页使用的图片归档接口，支持查看信息、批量下载、

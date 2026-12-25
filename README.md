@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-18.3%2B-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 直接对接微软必应首页的每日壁纸归档接口，不经过第三方封装。仓库同时提供 **Python** 和 **Node.js** 两套代码：
 
@@ -274,10 +274,15 @@ CI 配置位于 `.github/workflows/ci.yml`，在 push 到 `main` 和 Pull Reques
 
 ## 免责声明
 
-- 本项目仅用于学习与个人桌面壁纸下载，与 Microsoft、Bing 没有任何关联。
+- 本项目主要面向学习与个人桌面壁纸下载场景，与 Microsoft、Bing 没有任何关联。
 - 接口来自必应首页自身使用的图片归档服务，并非官方开放 API，本项目不对其长期稳定性作任何保证。
-- 壁纸图片的版权归原作者及相应权利人所有，本项目不主张任何图片版权。
+- 壁纸图片的版权归原作者及相应权利人所有，本项目不主张任何图片版权；代码许可证（MITNC-1.1）不改变壁纸图片本身的版权归属。
 
 ## License
 
-[MIT](LICENSE) © 2026 bing-daily-wallpaper contributors
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（`LicenseRef-MITNC-1.1`），版权人：bing-daily-wallpaper contributors。
+
+- 完整条款以仓库根目录的 [LICENSE](LICENSE) 为准；许可证原文来自 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，仅替换了版权人一行。
+- 这是 **source-available** 许可证，不是 OSI 认可的开源许可证，GitHub 会显示为 `Other`。
+- 名称中的 `NC` 指 **No Capture**，不是 NonCommercial：对非 Excluded Party，商业使用、修改、分发和转售仍然允许；条款主要限制符合 LICENSE 第 2(a) 节定义的 Excluded Party（例如对公众限制研究能力、却对内部或特权群体开放前沿模型的 AI 实验室）。
+- 源代码文件已按官方建议添加 `SPDX-License-Identifier: LicenseRef-MITNC-1.1` 与 TDM 权利保留声明；`javascript/package.json` 使用 `"license": "SEE LICENSE IN LICENSE"`。

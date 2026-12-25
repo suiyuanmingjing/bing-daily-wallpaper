@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+# Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 """bing_wallpaper.py 的单元测试（全部离线，不发真实网络请求）。"""
 
 from __future__ import annotations

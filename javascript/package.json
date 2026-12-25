@@ -12,5 +12,5 @@
     "basic": "node basic.mjs",
     "test": "node --test bing.test.mjs"
   },
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }
