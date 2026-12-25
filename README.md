@@ -280,9 +280,4 @@ CI 配置位于 `.github/workflows/ci.yml`，在 push 到 `main` 和 Pull Reques
 
 ## License
 
-本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（`LicenseRef-MITNC-1.1`），版权人：bing-daily-wallpaper contributors。
-
-- 完整条款以仓库根目录的 [LICENSE](LICENSE) 为准；许可证原文来自 [the-shop/mitnc v1.1](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)，仅替换了版权人一行。
-- 这是 **source-available** 许可证，不是 OSI 认可的开源许可证，GitHub 会显示为 `Other`。
-- 名称中的 `NC` 指 **No Capture**，不是 NonCommercial：对非 Excluded Party，商业使用、修改、分发和转售仍然允许；条款主要限制符合 LICENSE 第 2(a) 节定义的 Excluded Party（例如对公众限制研究能力、却对内部或特权群体开放前沿模型的 AI 实验室）。
-- 源代码文件已按官方建议添加 `SPDX-License-Identifier: LicenseRef-MITNC-1.1` 与 TDM 权利保留声明；`javascript/package.json` 使用 `"license": "SEE LICENSE IN LICENSE"`。
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（`LicenseRef-MITNC-1.1`）
